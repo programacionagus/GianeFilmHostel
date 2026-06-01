@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+    <title>Para Giane  ❤️
+
+    </title>
+
+    <style>
+
+        body {
+            background-color:black;
+            font-family: Arial;
+        }
+
+        .container {
+            display: flex;
+            justify-content:center;
+            gap: 100px;
+            margin-top: 100px;
+        }
+        .card {
+    transition: 0.3s;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+}    
+
+.card:hover {
+        transform: scale(1.05);
+
+}
+.titulo {
+    color:white;
+    font-family: Georgia;
+    text-align: center;
+    margin-top: 40px;
+
+}
+ 
+
+    </style>
+
+</head>
+
+<body>
+     <h1 class="titulo">GianeFilmHostel</h1>
+     
+<div class="container">
+<div class="card">
+
+        <h1>❤️ Giane ❤️</h1>
+
+        <p>La novia más linda</p>
+
+       <button onclick="mensajeamor()">
+    AMOR
+
+</button>
+       
+       <p id="mensajeamor"></p>
+    
+       
+
+</div>
+
+
+    <div class="card">
+
+        <h1>🎬 Películas 🎬</h1>
+
+        <p>Batman - Interstellar</p>
+
+       <button onclick="mensajepelicula()">
+    VER
+</button>
+
+<p id="mensajepelicula"></p>
+
+</div>
+  
+
+
+
+<div class="card">
+      <h1>🐛 Reserva aqui 🐛</h1>
+      <p> Atendimiento las 24hs del dia </p>
+           <button onclick="mensajereserva()">
+            Reserva aqui
+                        </button>
+
+</div>
+ 
+</div>
+</body>
+<script>
+
+function mensajeamor(){
+   document.getElementById("mensajeamor").innerHTML =
+    "❤️ Sos el amor de mi vida ❤️";
+}
+</script>
+
+<script>
+    function mensajepelicula(){
+     document.getElementById("mensajepelicula").innerHTML =
+        "proximamente solo aqui🎥";
+     
+}
+      
+</script>
+
+<script>
+let nombre = "Giane"; 
+
+alert(nombre); 
+ 
+</script>
+
+<script>
+    function mensajereserva(){
+        let notificacion = "proximamente"
+        alert (notificacion)
+    }
+    
+      
+</script>
+
+</html>
